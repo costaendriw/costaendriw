@@ -40,8 +40,8 @@ I build REST APIs, integrations and AI-powered automations that solve real busin
 
 ## 🎓 Education
 
-- **Systems Analysis and Development** (Associate degree) — Estácio · 2024 – 2027
-- **Accounting** (Bachelor's) — Estácio · 2025 – in progress
+- **Systems Analysis and Development** (Associate degree) — Estácio · in progress, expected Jun 2028
+- **Accounting** (Bachelor's) — Estácio · in progress, expected  Dec 2029
   → I combine software and accounting knowledge to automate back-office and finance workflows.
 
 ## 🌱 Currently
